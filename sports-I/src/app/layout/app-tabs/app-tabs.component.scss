@@ -1,0 +1,7 @@
+:host { display:flex; flex-direction:column; height:100%; background:#090a0c; color:#f7f7f8; }
+.app-main { flex:1; min-height:0; }
+.bottom-tabs { z-index:20; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); min-height:76px; padding:8px 8px max(8px,env(safe-area-inset-bottom)); border-top:1px solid #303136; background:rgba(12,13,15,.97); }
+.tab-link { position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; color:#e3e3e6; text-decoration:none; font-size:clamp(10px,2.8vw,13px); white-space:nowrap; }
+.tab-link ion-icon { font-size:25px; }
+.tab-link.active { color:#ff6b00; font-weight:700; }
+.tab-link.active::after { content:''; position:absolute; bottom:-8px; width:55%; height:3px; border-radius:3px; background:#ff6b00; }

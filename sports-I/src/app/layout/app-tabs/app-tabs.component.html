@@ -1,0 +1,8 @@
+<main class="app-main"><router-outlet></router-outlet></main>
+<nav class="bottom-tabs" aria-label="Navegación principal">
+  @for (tab of tabs; track tab.path) {
+    <a class="tab-link" [routerLink]="tab.path" routerLinkActive="active" [attr.aria-label]="tab.label">
+      <ion-icon [name]="tab.icon" aria-hidden="true"></ion-icon><span>{{ tab.label }}</span>
+    </a>
+  }
+</nav>
