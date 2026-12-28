@@ -27,12 +27,13 @@ export class SplashPage implements OnInit {
     private router: Router
   ) {}
 
-  async ngOnInit(): Promise<void> {
+  async ngOnInit(): Promise<void> 
+  {
 
     this.selectRandomImage();
 
     const minimumDisplayTime = new Promise(resolve =>
-      setTimeout(resolve, 15000)
+      setTimeout(resolve, 5000)
     );
 
     const authentication = this.authService.tryAutoLogin();
@@ -43,7 +44,7 @@ export class SplashPage implements OnInit {
     ]);
 
     await this.router.navigateByUrl(
-      isAuthenticated ? '/feed' : '/login',
+      !isAuthenticated ? '/feed' : '/login',
       { replaceUrl: true }
     );
   }
